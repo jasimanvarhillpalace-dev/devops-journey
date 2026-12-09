@@ -159,3 +159,89 @@ CLI – Command Line Interface.
 GUI – Graphical User Interface.
 
 Open source – Source code is available for inspection and modification under its licence.
+==================================================
+NOTEBOOK 2 – PRACTICAL COMMANDS
+==================================================
+
+1. LINUX SYSTEM INFORMATION COMMANDS
+
+COMMAND: uname -a
+
+Purpose: Displays Linux kernel and system information.
+
+Usage:
+
+    uname -a
+
+COMMAND: cat /etc/os-release
+
+Purpose: Displays Linux distribution details.
+
+Usage:
+
+    cat /etc/os-release
+
+COMMAND: whoami
+
+Purpose: Displays the current username.
+
+Usage:
+
+    whoami
+
+COMMAND: hostname
+
+Purpose: Displays the computer hostname.
+
+Usage:
+
+    hostname
+
+COMMAND: pwd
+
+Purpose: Displays the current working directory.
+
+Usage:
+
+    pwd
+
+2. WINDOWS POWERSHELL – WSL COMMANDS
+
+IMPORTANT: These commands are executed in Windows PowerShell, not inside Ubuntu.
+
+COMMAND: wsl --status
+
+Purpose: Shows WSL configuration and status.
+
+COMMAND: wsl --list --verbose
+
+Purpose: Lists installed Linux distributions and their WSL versions.
+
+COMMAND: wsl --shutdown
+
+Purpose: Shuts down running WSL distributions.
+
+COMMAND: wsl
+
+Purpose: Starts the default Linux distribution.
+
+EXAMPLES:
+
+    wsl --status
+
+    wsl --list --verbose
+
+Example output:
+
+NAME      STATE      VERSION
+    Ubuntu    Running    2
+
+This indicates Ubuntu is running using WSL2.
+
+To stop WSL:
+
+    wsl --shutdown
+
+To reopen Ubuntu:
+
+    wsl
